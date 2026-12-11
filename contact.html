@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Online Music Learning</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div class="wrap"><a class="brand" href="index.html">Online Music Learning</a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a> <a href="lessons.html">Lessons</a> <a href="practice.html">Practice</a> <a href="gallery.html">Gallery</a> <a href="contact.html" aria-current="page">Contact</a>
+</nav>
+</div>
+</header>
+<main class="wrap" id="main" tabindex="-1">
+<h1>Contact Online Music Learning</h1>
+<div class="grid contact-grid">
+<section>
+<h2>Lesson enquiries</h2>
+<p>Ask about a lesson or send feedback. The form checks your enquiry and prepares a draft in your email app.</p>
+<p><a href="mailto:12202892@students.koi.edu.au">12202892@students.koi.edu.au</a> · <a href="https://www.instagram.com/explore/tags/musiclessons/">Explore music lessons on Instagram</a>
+</p>
+</section>
+<section class="contact-panel">
+<h2>Write an enquiry</h2>
+<form id="contact">
+<label for="name">Name</label>
+<input id="name" required maxlength="80" autocomplete="name">
+<label for="email">Email</label>
+<input id="email" type="email" required autocomplete="email">
+<label for="message">Message</label>
+<textarea id="message" required minlength="10" maxlength="1000" rows="5" aria-describedby="message-hint"></textarea>
+<p id="message-hint">Use at least 10 characters.</p>
+<button disabled>Prepare email</button><noscript>
+<p>Use the email address above to contact us.</p></noscript>
+<p id="contact-result" class="feedback" role="status">
+</p>
+<p><a id="open-email" hidden>Open email draft</a></p>
+</form>
+</section>
+</div>
+</main>
+<footer>
+<div class="wrap">
+<p>Online Music Learning</p><a href="contact.html">Contact</a>
+</div>
+</footer>
+</body>
+</html>

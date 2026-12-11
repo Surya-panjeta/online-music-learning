@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | Online Music Learning</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<div class="wrap"><a class="brand" href="index.html">Online Music Learning</a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a> <a href="lessons.html">Lessons</a> <a href="practice.html">Practice</a> <a href="gallery.html" aria-current="page">Gallery</a> <a href="contact.html">Contact</a>
+</nav>
+</div>
+</header>
+<main class="wrap" id="main" tabindex="-1">
+<h1>Media gallery</h1>
+<p>Select a picture to open a larger view.</p>
+<div class="grid lesson-grid">
+<figure id="keyboard-media"><a class="zoom" href="media/keyboard.svg" aria-label="Enlarge the keyboard diagram">
+<img src="media/keyboard.svg" alt="Three white keys labelled C, D and E with black keys between them" width="480" height="240"></a>
+<figcaption>Finding C, D and E on a keyboard.</figcaption>
+</figure>
+<figure><a class="zoom" href="media/rhythm.svg" aria-label="Enlarge the rhythm diagram">
+<img src="media/rhythm.svg" alt="Four beats with claps on beats two and four" width="480" height="240"></a>
+<figcaption>Counting a four-beat pattern.</figcaption>
+</figure>
+<figure><a class="zoom" href="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/PianoKeyboard2.jpg/960px-PianoKeyboard2.jpg" aria-label="Enlarge the piano keyboard photo">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/PianoKeyboard2.jpg/960px-PianoKeyboard2.jpg" alt="Close-up of black and white piano keys" width="960" height="640" loading="lazy"></a>
+<figcaption>Piano keyboard photo by Raysonho, <a href="https://commons.wikimedia.org/wiki/File:PianoKeyboard2.jpg">Wikimedia Commons</a> (CC0).</figcaption>
+</figure>
+<figure id="guitar-photo">
+  <a class="zoom" href="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Acoustic_guitar.jpg/960px-Acoustic_guitar.jpg" aria-label="Enlarge the acoustic guitar photo">
+    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Acoustic_guitar.jpg/960px-Acoustic_guitar.jpg" alt="An acoustic guitar showing its body, sound hole and strings" width="960" height="720" loading="lazy">
+  </a>
+  <figcaption>Acoustic guitar. Photo by Massimo Giuliani, <a href="https://commons.wikimedia.org/wiki/File:Acoustic_guitar.jpg">Wikimedia Commons</a> (public domain).</figcaption>
+</figure>
+<figure id="drum-photo">
+  <a class="zoom" href="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Drumskit.jpg/960px-Drumskit.jpg" aria-label="Enlarge the drum kit photo">
+    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Drumskit.jpg/960px-Drumskit.jpg" alt="A drum kit with drums and cymbals arranged around the drummer’s seat" width="960" height="720" loading="lazy">
+  </a>
+  <figcaption>Drum kit. Photo by Poecus, <a href="https://commons.wikimedia.org/wiki/File:Drumskit.jpg">Wikimedia Commons</a> (public domain).</figcaption>
+</figure>
+</div>
+<section>
+<h2>Listen to the count</h2><audio controls preload="none" src="media/four-beats.wav">Four equally spaced clicks.</audio>
+<p>The first beat is higher in pitch. Three lower clicks follow at half-second intervals.</p>
+</section>
+<dialog id="preview" aria-labelledby="preview-title">
+<h2 id="preview-title">Picture preview</h2>
+<form method="dialog">
+<button>Close</button>
+</form>
+<img id="preview-image" alt="" width="480" height="240">
+</dialog>
+</main>
+<footer>
+<div class="wrap">
+<p>Online Music Learning</p><a href="contact.html">Contact</a>
+</div>
+</footer>
+</body>
+</html>
